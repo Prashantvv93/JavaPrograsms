@@ -1,0 +1,28 @@
+//=> git config --global user.name "Prashantvv"
+//=> git config --gobal user.email "prashantvvhanakhande@gmail.com"
+//=> git config --global color.ui auto
+
+                //git to local
+
+//=> git clone "https://github.com/Prashantvv93/myFirstRepo.git"
+//----->and go to folder(cd)
+//=> git status 
+//=> git add <filename>     or    "."-> to all file 
+//=> git commit -m "js file is addded"
+//=> git push origin main
+
+                // local to git
+
+//=> git init
+//=> git status
+//=> git add .
+//=> git commit -m "description"
+//=> git status
+
+//---->befor pushing to git we need to create a new repo on github
+//=> git remote add origin "link of new rep"
+//=> git remote -v    -----> to verify remote
+//=> git branch       -----> to check branch
+//=> git branch -M "name"   ----> to rename branch
+//=> git push origin main   ----> to push "OR" 
+//=> git push -u origin main  --> now we can use only "git push" it works on same repo on long time
